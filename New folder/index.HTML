@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài thực hành bố cục website</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            background: url("https://img.upanh.moe/vxk3h7ny/z7482732048225-2f3f714875a0299d823ad85fd9aa58e6-jpg.jpg.webp")
+                        no-repeat center center;
+            background-size: cover;
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+
+        .welcome {
+            font-size: 42px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            margin-bottom: 2rem;
+            background: rgba(255, 255, 255, 0.75);
+            display: inline-block;
+            padding: 14px 28px;
+            border-radius: 12px;
+        }
+
+        .slogan {
+            display: flex;
+            padding: 0 3rem;
+        }
+
+        .block_3 {
+            width: 33.3333%;
+            padding: 1.5rem;
+            margin: 0 5px;
+            border: 1px solid #aaa;
+            background-color: rgba(255, 255, 255, 0.85);
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 8px;
+        }
+
+        /* ===== CONTENT ===== */
+        .content {
+            background-color: #e69138;
+            padding: 2.5rem 0;
+            text-align: center;
+        }
+
+        .content-title {
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+        }
+
+        .content-title::after {
+            content: "";
+            display: block;
+            width: 140px;
+            height: 4px;
+            background-color: #000;
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        .content-row {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .content-box {
+            width: 50%;
+            padding: 1.5rem;
+            background-color: #ffd966;
+            border: 1px solid #fff;
+        }
+
+        .content-box img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            margin-bottom: 10px;
+            border-radius: 8px;
+        }
+
+        .content-box p {
+            font-size: 16px;
+            line-height: 1.6;
+            font-weight: 400;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background-color: #cc4125;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 15px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="welcome">
+            WEDSIDE CỦA 12C3-23
+        </div>
+
+        <div class="slogan">
+            <div class="block_3">ĐOÀN KẾT</div>
+            <div class="block_3">HÒA ĐỒNG</div>
+            <div class="block_3">HỌC TẬP</div>
+        </div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+        <div class="content-title">PHẦN NỘI DUNG CHÍNH</div>
+
+        <div class="content-row">
+            <div class="content-box">
+                <img src="https://i.ytimg.com/vi/s5dSHclWj94/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGFUgZSgzMA8=&rs=AOn4CLARtCN7QX8FWB2RELCAKHPNxECOsg=1">
+                <p>Học sinh tập trung học tập trên lớp để tiếp thu kiến thức hiệu quả.</p>
+            </div>
+
+            <div class="content-box">
+                    <a href='https://upanh.moe/albums/7FDiXg' class='lightbox-link'><img src='https://img.upanh.moe/S4mS4Vc7/z7482706504940-25b0b0abe2d3503872c121caad2db131-jpg.jpg' alt='Album ảnh mã 3365'></a>
+                <p>Hoạt động nhóm giúp phát triển kỹ năng giao tiếp và hợp tác.</p>
+            </div>
+
+            <div class="content-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTftUCMWgN4wbLf8BLzPilmnCReshr0IsDoLg&s">
+                <p>Ứng dụng công nghệ trong học tập giúp việc học trở nên sinh động.</p>
+            </div>
+
+            <div class="content-box">
+                <a href='https://upanh.moe/albums/D8Ckhv' class='lightbox-link'><img src='https://img.upanh.moe/chchrxGP/z7482706551954-b0c752eaa3d5d7c365443c6a186f1421-jpg.jpg' alt='Album ảnh mã 3366'></a>
+                <p>Trang bị kiến thức vững vàng là hành trang cho tương lai.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        Cảm ơn bạn đã ghé thăm website. Chúc bạn học tập tốt và đạt nhiều thành công!
+    </div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài thực hành bố cục website</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+        }
+
